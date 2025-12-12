@@ -1,0 +1,438 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Bai Jamjuree";
+}
+
+main {
+  /* width: 50%; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* margin: 20px; */
+  background-color: #fff;
+}
+
+img {
+  display: inline-block;
+}
+
+.logo-img {
+  background-image: url("./images/bg-header-desktop.png");
+  padding: 6rem 0;
+  margin-bottom: -1.2rem;
+  background-color: #ffffff86;
+}
+
+/* SECTION 1 */
+
+.sect1 {
+  margin-bottom: 50px;
+}
+
+.sect1 p {
+  margin-left: 20rem;
+  margin-top: 0.5rem;
+}
+
+p {
+  font-size: 18px;
+  width: 50%;
+  color: hsl(201, 11%, 66%);
+  font-weight: 600;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: hsl(210, 10%, 33%);
+  font-weight: 700;
+}
+
+.btn a {
+  display: inline-block;
+  border-radius: 50px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  margin: 2rem 0.6rem 5rem;
+  font-family: "Bai Jamjuree";
+}
+
+.btn {
+  /* margin-left: -3rem; */
+}
+
+.btnn {
+  margin-left: 2rem;
+}
+
+.bbtn {
+  background-color: hsl(233, 100%, 69%);
+  padding: 0.7rem 1.2rem;
+  box-shadow: -3px 5px 10px hsl(233, 100%, 69%);
+}
+
+.gbtn {
+  background-color: hsl(171, 66%, 44%);
+  padding: 0.7rem 1.2rem;
+  box-shadow: -3px 5px 8px hsl(171, 66%, 44%);
+}
+
+.btn a:hover {
+  /* transition: all 0.3s ease-in-out 1s; */
+  transform: scale(1.1);
+}
+
+/* SECTION TWO  */
+.sect2 {
+  display: flex;
+  margin-left: 5rem;
+}
+
+.txt-sect {
+  margin-left: 6rem;
+  margin-top: 2rem;
+}
+.txt-sect p {
+  width: 330px;
+  margin: 10px 0;
+  text-align: left;
+  margin-bottom: 5rem;
+}
+
+.txt-sect h4 {
+  text-align: left;
+}
+
+.wrapper {
+  display: flex;
+  margin-bottom: 8rem;
+  justify-content: space-around;
+}
+
+.wrapper img,
+.wrapper h4 {
+  margin-bottom: 2rem;
+  margin-left: -9rem;
+}
+
+.first {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  margin-left: -4rem;
+}
+
+.first img,
+.first h4 {
+  margin-left: 5rem;
+}
+
+.sect3 {
+  margin-top: 10rem;
+}
+
+.sect3-first-wp {
+  margin-bottom: 5rem;
+}
+
+.sect3 p {
+  margin-left: 23rem;
+  margin-top: 1rem;
+}
+
+.third p {
+  margin-right: 2rem;
+  margin-left: -4rem;
+  font-size: 0.85rem;
+  width: 100%;
+  margin-top: -1rem;
+}
+
+.second p {
+  margin-right: 2rem;
+  margin-left: -5rem;
+  font-size: 0.85rem;
+  width: 100%;
+  margin-top: -1rem;
+}
+
+.first p {
+  font-size: 0.85rem;
+  margin-left: 2rem;
+  width: 67%;
+  margin-top: -1rem;
+}
+
+.superC {
+  margin-bottom: 5rem;
+}
+
+#partners {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 8rem;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+footer {
+  background-color: hsl(180, 25%, 94%);
+  display: flex;
+  justify-content: space-around;
+  text-align: left;
+  padding: 2rem;
+}
+
+ol {
+  list-style-type: none;
+}
+
+ol a {
+  text-decoration: none;
+  color: hsl(210, 10%, 33%);
+  font-weight: 400;
+  line-height: 2rem;
+}
+
+.footer-li {
+  display: flex;
+  gap: 10rem;
+}
+
+li:hover {
+  /* transition: all 0.3s ease-in-out 1s; */
+  transform: scale(1.1);
+  color: hsl(171, 66%, 44%);
+}
+
+li a:hover {
+  color: hsl(171, 66%, 44%);
+}
+
+.logo-wp:hover {
+  transition: all 1s ease-in-out;
+  transform: rotate(360deg);
+}
+
+.footer-scocials a {
+  display: inline-block;
+  font-size: 1.3rem;
+  margin-right: 2rem;
+  text-decoration: none;
+  color: hsl(210, 10%, 33%);
+}
+
+.footer-scocials a:hover {
+  display: inline-block;
+  /* transition: all 0.3s ease-in-out 1s; */
+  transform: scale(1.3);
+  color: hsl(171, 66%, 44%);
+}
+
+.footer-scocials:hover {
+  color: hsl(171, 66%, 44%);
+}
+
+@media (max-width: 375px) {
+  body {
+    min-height: 100vh;
+    text-align: center;
+    font-family: "Bai Jamjuree";
+  }
+
+  main {
+    /* width: 50%; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* margin: 20px; */
+    background-color: #fff;
+  }
+
+  h1 {
+    font-size: clamp(1.5rem, 9vw, 3rem);
+  }
+
+  .sect1 p {
+    margin-left: 2rem;
+    margin-top: 0.5rem;
+  }
+
+  p {
+    font-size: 16px;
+    width: 80%;
+    color: hsl(201, 11%, 66%);
+    font-weight: 600;
+  }
+
+  .btn {
+    margin-left: 1.7rem;
+    margin-bottom: 4rem;
+    width: 300px;
+  }
+
+  .btn a {
+    display: block;
+    /* display: inline-block;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500; */
+    margin: 2rem 0.6rem 0rem;
+  }
+
+  .pc-sect img {
+    margin-left: -5rem;
+    width: 300px;
+  }
+
+  .txt-sect {
+    margin-left: 0;
+  }
+
+  .txt-sect p {
+    margin: 10px -4rem;
+    text-align: center;
+  }
+
+  .txt-sect h4 {
+    font-size: 1.5rem;
+    margin-left: 0.5rem;
+    /* text-align: left; */
+  }
+
+  .sync {
+    padding-left: 1.5rem;
+  }
+
+  .quick {
+    padding-left: 1.1rem;
+  }
+
+  .sect2 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5rem;
+  }
+
+  .sect3 p {
+    margin-left: 2rem;
+    margin-top: 1rem;
+  }
+
+  .device {
+    width: 300px;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  /* */
+
+  .wrapper img,
+  .wrapper h4 {
+    margin-left: -1rem;
+  }
+
+  .first {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    margin-left: -5rem;
+  }
+
+  .first img,
+  .first h4 {
+    margin-left: 5rem;
+  }
+
+  .sect3 {
+    margin-top: 10rem;
+  }
+
+  .sect3-first-wp {
+    margin-bottom: 5rem;
+  }
+
+  .third p {
+    margin-right: 2rem;
+    margin-left: 1.5rem;
+    font-size: 0.85rem;
+    width: 86%;
+    margin-top: -1rem;
+  }
+
+  .second p {
+    margin-right: 2rem;
+    margin-left: 2rem;
+    font-size: 0.85rem;
+    width: 84%;
+    margin-top: -1rem;
+  }
+
+  .first p {
+    font-size: 0.85rem;
+    margin-left: 5rem;
+    width: 67%;
+    margin-top: -1rem;
+  }
+
+  #partners {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0rem;
+  }
+
+  #partners img {
+    width: 110px;
+    margin-bottom: 4rem;
+    margin-right: 0.5rem;
+  }
+
+  footer {
+    background-color: hsl(180, 25%, 94%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    padding: 2rem;
+  }
+
+  .footer-li {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin: 1.5rem 0.2em;
+  }
+
+  .footer-scocials a {
+    margin-right: 1.5rem;
+  }
+
+  .footer-scocials {
+    margin-left: 2rem;
+  }
+}
